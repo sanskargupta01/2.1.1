@@ -1,0 +1,9 @@
+{
+  "name": "product-crud-mongoose",
+  "version": "1.0.0",
+  "description": "Product CRUD API using Mongoose deployed on Vercel",
+  "main": "index.js",
+  "dependencies": {
+    "mongoose": "^8.0.0"
+  }
+}
